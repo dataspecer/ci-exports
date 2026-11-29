@@ -301,11 +301,21 @@
         padding: 3px 10px;
       }
     
-      /* The IRI column takes the space the other columns leave, up to a limit. An IRI has no spaces to break at, so beyond it the IRI wraps anywhere. */
+      /* The concept scheme IRI is on its own line under the name. An IRI has no spaces to break at, so it wraps anywhere. */
       table.def.cv-list .cv-iri {
-        min-width: 16em;
-        max-width: 36em;
+        display: block;
         overflow-wrap: anywhere;
+      }
+    
+      .cv-tag {
+        display: inline-block;
+        margin-left: 0.5em;
+        padding: 0 0.6em;
+        border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+        border-radius: 1em;
+        background: color-mix(in srgb, currentColor 8%, transparent);
+        font-size: 0.75em;
+        white-space: nowrap;
       }
     
       /* Columns with a short content are as narrow as the content. */
@@ -320,10 +330,6 @@
         font-weight: bold;
         background: color-mix(in srgb, currentColor 8%, transparent);
         border-bottom: 2px solid color-mix(in srgb, currentColor 35%, transparent);
-      }
-    
-      table.def.cv-list .cv-center {
-        text-align: center;
       }
     
       a.cv-link + a.cv-link {
@@ -2541,22 +2547,20 @@
       <h2>Řízené slovníky</h2>
       <section>
         <h3>Seznam řízených slovníků</h3>
-        <p> Seznam obsahuje všechny řízené slovníky, které tato specifikace používá, s odkazy na dokumenaci a ke stažení. </p>
+        <p> Seznam obsahuje všechny řízené slovníky, které tato specifikace používá, s odkazy na dokumentaci a ke stažení. </p>
         <table class="def cv-table cv-list">
           <thead>
             <tr>
-              <th>Název</th>
-              <th class="cv-center cv-narrow">SKOS</th>
-              <th>IRI schématu konceptů</th>
+              <th>Název / IRI schématu konceptů SKOS</th>
               <th class="cv-narrow">Odkazy</th>
             </tr>
           </thead>
           <tbody>
             <tr id="cv-CV-A-letters">
-              <td>CV A (letters)</td>
-              <td class="cv-center">ano</td>
-              <td class="cv-iri"><a href="http://example.com/schemes/a"><code>http://example.com/schemes/a</code></a></td>
-              <td>
+              <td> CV A (letters) <span class="cv-tag">SKOS</span>
+                <code class="cv-iri">http://example.com/schemes/a</code>
+              </td>
+              <td class="cv-narrow">
                 <a class="cv-link" href="http://example.com/vocabularies/a" title="Přístupová adresa" aria-label="Přístupová adresa"><svg class="cv-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
                     <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
@@ -2564,10 +2568,10 @@
               </td>
             </tr>
             <tr id="cv-CV-B-digits">
-              <td>CV B (digits)</td>
-              <td class="cv-center">ano</td>
-              <td class="cv-iri"><a href="http://example.com/schemes/b"><code>http://example.com/schemes/b</code></a></td>
-              <td>
+              <td> CV B (digits) <span class="cv-tag">SKOS</span>
+                <code class="cv-iri">http://example.com/schemes/b</code>
+              </td>
+              <td class="cv-narrow">
                 <a class="cv-link" href="http://example.com/vocabularies/b" title="Přístupová adresa" aria-label="Přístupová adresa"><svg class="cv-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
                     <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
@@ -2575,10 +2579,10 @@
               </td>
             </tr>
             <tr id="cv-CV-without-a-pattern">
-              <td>CV without a pattern</td>
-              <td class="cv-center">ano</td>
-              <td class="cv-iri"><a href="http://example.com/schemes/none"><code>http://example.com/schemes/none</code></a></td>
-              <td>
+              <td> CV without a pattern <span class="cv-tag">SKOS</span>
+                <code class="cv-iri">http://example.com/schemes/none</code>
+              </td>
+              <td class="cv-narrow">
                 <a class="cv-link" href="http://example.com/vocabularies/none" title="Přístupová adresa" aria-label="Přístupová adresa"><svg class="cv-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
                     <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
