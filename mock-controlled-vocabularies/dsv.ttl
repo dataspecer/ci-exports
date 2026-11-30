@@ -10,11 +10,13 @@
 @prefix requirement: <https://w3id.org/dsv/requirement-level#>.
 @prefix role: <https://w3id.org/dsv/class-role#>.
 @prefix prof: <http://www.w3.org/ns/dx/prof/>.
+@prefix dsv-cv: <https://w3id.org/dsv/cv#>.
 @prefix dcat: <http://www.w3.org/ns/dcat#>.
 @prefix sh: <http://www.w3.org/ns/shacl#>.
 
 
-<http://example.com/profile#> a prof:Profile, dsv:ApplicationProfile.
+<http://example.com/profile#> a prof:Profile, dsv:ApplicationProfile;
+    dsv:controlledVocabularies <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2>.
 :Test dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Test"@en;
@@ -26,160 +28,160 @@
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_must_a>.
 
-<http://example.com/profile#Value_must_a/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_must_a;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#must>.
+<http://example.com/profile#Value_must_a/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_must_a;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#must>.
 :Value_must_a_class_regex dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Value must_a_class_regex"@en;
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_must_a_class_regex>.
 
-<http://example.com/profile#Value_must_a_class_regex/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_must_a_class_regex;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#must>.
+<http://example.com/profile#Value_must_a_class_regex/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_must_a_class_regex;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#must>.
 :Value_must_a_single dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Value must_a_single"@en;
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_must_a_single>.
 
-<http://example.com/profile#Value_must_a_single/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_must_a_single;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#must>.
+<http://example.com/profile#Value_must_a_single/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_must_a_single;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#must>.
 :Value_must_a_object dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Value must_a_object"@en;
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_must_a_object>.
 
-<http://example.com/profile#Value_must_a_object/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_must_a_object;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#must>.
+<http://example.com/profile#Value_must_a_object/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_must_a_object;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#must>.
 :Value_at_least_one_a dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Value at_least_one_a"@en;
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_at_least_one_a>.
 
-<http://example.com/profile#Value_at_least_one_a/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_at_least_one_a;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#at-least-1>.
+<http://example.com/profile#Value_at_least_one_a/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_at_least_one_a;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#at-least-1>.
 :Value_at_least_one_a_single dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Value at_least_one_a_single"@en;
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_at_least_one_a_single>.
 
-<http://example.com/profile#Value_at_least_one_a_single/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_at_least_one_a_single;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#at-least-1>.
+<http://example.com/profile#Value_at_least_one_a_single/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_at_least_one_a_single;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#at-least-1>.
 :Value_at_least_one_a_object dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Value at_least_one_a_object"@en;
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_at_least_one_a_object>.
 
-<http://example.com/profile#Value_at_least_one_a_object/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_at_least_one_a_object;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#at-least-1>.
+<http://example.com/profile#Value_at_least_one_a_object/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_at_least_one_a_object;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#at-least-1>.
 :Value_at_least_one_a_and_b dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Value at_least_one_a_and_b"@en;
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_at_least_one_a_and_b>.
 
-<http://example.com/profile#Value_at_least_one_a_and_b/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_at_least_one_a_and_b;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#at-least-1>.
+<http://example.com/profile#Value_at_least_one_a_and_b/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_at_least_one_a_and_b;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#at-least-1>.
 
-<http://example.com/profile#Value_at_least_one_a_and_b/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-b> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_at_least_one_a_and_b;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-b>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#at-least-1>.
+<http://example.com/profile#Value_at_least_one_a_and_b/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-b> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_at_least_one_a_and_b;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-b>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#at-least-1>.
 :Value_recommended_a_default dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Value recommended_a_default"@en;
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_recommended_a_default>.
 
-<http://example.com/profile#Value_recommended_a_default/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_recommended_a_default;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#recommended>.
+<http://example.com/profile#Value_recommended_a_default/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_recommended_a_default;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#recommended>.
 :Value_recommended_a_require dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Value recommended_a_require"@en;
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_recommended_a_require>.
 
-<http://example.com/profile#Value_recommended_a_require/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_recommended_a_require;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#recommended>.
+<http://example.com/profile#Value_recommended_a_require/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_recommended_a_require;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#recommended>.
 :Value_recommended_a_restrict dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Value recommended_a_restrict"@en;
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_recommended_a_restrict>.
 
-<http://example.com/profile#Value_recommended_a_restrict/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_recommended_a_restrict;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#recommended>.
+<http://example.com/profile#Value_recommended_a_restrict/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_recommended_a_restrict;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#recommended>.
 :Value_recommended_a_both dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Value recommended_a_both"@en;
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_recommended_a_both>.
 
-<http://example.com/profile#Value_recommended_a_both/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_recommended_a_both;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#recommended>.
+<http://example.com/profile#Value_recommended_a_both/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_recommended_a_both;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#recommended>.
 :Value_may_a dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Value may_a"@en;
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_may_a>.
 
-<http://example.com/profile#Value_may_a/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_may_a;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#may>.
+<http://example.com/profile#Value_may_a/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_may_a;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#may>.
 :Value_must_without_pattern dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Value must_without_pattern"@en;
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_must_without_pattern>.
 
-<http://example.com/profile#Value_must_without_pattern/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-none> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_must_without_pattern;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-none>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#must>.
+<http://example.com/profile#Value_must_without_pattern/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-none> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_must_without_pattern;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-none>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#must>.
 :Value_at_least_one_a_recommended_b_require dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Value at_least_one_a_recommended_b_require"@en;
     a dsv:ClassProfile;
     dsv:class <http://example.com/vocabulary#Value_at_least_one_a_recommended_b_require>.
 
-<http://example.com/profile#Value_at_least_one_a_recommended_b_require/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_at_least_one_a_recommended_b_require;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#at-least-1>.
+<http://example.com/profile#Value_at_least_one_a_recommended_b_require/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-a> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_at_least_one_a_recommended_b_require;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-a>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#at-least-1>.
 
-<http://example.com/profile#Value_at_least_one_a_recommended_b_require/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-b> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Value_at_least_one_a_recommended_b_require;
-    dsv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-b>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#recommended>.
+<http://example.com/profile#Value_at_least_one_a_recommended_b_require/controlled-vocabulary-assignment/vocabulary/http%3A%2F%2Fexample.com%2Fprofile%2Fcontrolled-vocabulary-catalog%2Fcv-json-schema-test-v2%2Fdataset%2Fcv-json-schema-test-v2-cv-b> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Value_at_least_one_a_recommended_b_require;
+    dsv-cv:controlledVocabulary <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2/dataset/cv-json-schema-test-v2-cv-b>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#recommended>.
 :must_a dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "must_a"@en;
