@@ -79,21 +79,28 @@
             },
             {
               "@id": "https://mff-uk.github.io/specifications/dcat-ap#",
-              "title": {},
+              "title": {
+                "cs": "DCAT-AP 3.0.1 na základě DCAT 3 DAP",
+                "en": "DCAT-AP 3.0.1 based on DCAT 3 DAP"
+              },
               "hasResource": {
                 "hasArtifact": "https://mff-uk.github.io/specifications/dcat-ap/"
               }
             },
             {
               "@id": "https://model.ccmm.cz/vocabulary/ccmm#",
-              "title": {},
+              "title": {
+                "en": "Czech Core Metadata Vocabulary"
+              },
               "hasResource": {
                 "hasArtifact": "https://techlib.github.io/CCMM-V/en/"
               }
             },
             {
               "@id": "https://model.ccmm.cz/vocabulary/datacite#",
-              "title": {},
+              "title": {
+                "en": "DataCite"
+              },
               "hasResource": {
                 "hasArtifact": "https://michalmed.github.io/DataCite/en/"
               }
@@ -1878,11 +1885,21 @@
         padding: 3px 10px;
       }
     
-      /* The IRI column takes the space the other columns leave, up to a limit. An IRI has no spaces to break at, so beyond it the IRI wraps anywhere. */
+      /* The concept scheme IRI is on its own line under the name. An IRI has no spaces to break at, so it wraps anywhere. */
       table.def.cv-list .cv-iri {
-        min-width: 16em;
-        max-width: 36em;
+        display: block;
         overflow-wrap: anywhere;
+      }
+    
+      .cv-tag {
+        display: inline-block;
+        margin-left: 0.5em;
+        padding: 0 0.6em;
+        border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+        border-radius: 1em;
+        background: color-mix(in srgb, currentColor 8%, transparent);
+        font-size: 0.75em;
+        white-space: nowrap;
       }
     
       /* Columns with a short content are as narrow as the content. */
@@ -1897,10 +1914,6 @@
         font-weight: bold;
         background: color-mix(in srgb, currentColor 8%, transparent);
         border-bottom: 2px solid color-mix(in srgb, currentColor 35%, transparent);
-      }
-    
-      table.def.cv-list .cv-center {
-        text-align: center;
       }
     
       a.cv-link + a.cv-link {
