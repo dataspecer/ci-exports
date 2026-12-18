@@ -769,12 +769,12 @@
     <result>
       <binding name="s"><uri>https://creativecommons.org/licenses/by/4.0/</uri></binding>
       <binding name="p"><uri>http://purl.org/dc/terms/title</uri></binding>
-      <binding name="o"><literal xml:lang="en">Creative Commons Attribution 4.0 International License</literal></binding>
+      <binding name="o"><literal xml:lang="en">Creative Commons Attribution 4.0 International</literal></binding>
     </result>
     <result>
       <binding name="s"><uri>https://creativecommons.org/licenses/by/4.0/</uri></binding>
       <binding name="p"><uri>http://purl.org/dc/terms/title</uri></binding>
-      <binding name="o"><literal xml:lang="cs">Creative Commons Uveďte původ 4.0 Mezinárodní licence</literal></binding>
+      <binding name="o"><literal xml:lang="cs">Creative Commons Uveďte původ 4.0 Mezinárodní</literal></binding>
     </result>
     <result>
       <binding name="s"><uri>https://creativecommons.org/licenses/by/4.0/</uri></binding>

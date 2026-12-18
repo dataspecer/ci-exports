@@ -20,8 +20,8 @@
 <http://www.iana.org/assignments/media-types/image/tiff> <http://www.w3.org/2004/02/skos/core#prefLabel> "image/tiff"@en .
 <http://www.iana.org/assignments/media-types/text/plain> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/dc/terms/MediaType> .
 <http://www.iana.org/assignments/media-types/text/plain> <http://www.w3.org/2004/02/skos/core#prefLabel> "text/plain"@en .
-<https://creativecommons.org/licenses/by/4.0/> <http://purl.org/dc/terms/title> "Creative Commons Attribution 4.0 International License"@en .
-<https://creativecommons.org/licenses/by/4.0/> <http://purl.org/dc/terms/title> "Creative Commons Uveďte původ 4.0 Mezinárodní licence"@cs .
+<https://creativecommons.org/licenses/by/4.0/> <http://purl.org/dc/terms/title> "Creative Commons Attribution 4.0 International"@en .
+<https://creativecommons.org/licenses/by/4.0/> <http://purl.org/dc/terms/title> "Creative Commons Uveďte původ 4.0 Mezinárodní"@cs .
 <https://creativecommons.org/licenses/by/4.0/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/dc/terms/LicenseDocument> .
 <https://data.narodni-repozitar.cz/heyrovsky/datasets/1m3t2-78951/files/CebecauerTkadlec_GACR2026_MindMap.pdf> <http://purl.org/dc/terms/format> <http://publications.europa.eu/resource/authority/file-type/PDF> .
 <https://data.narodni-repozitar.cz/heyrovsky/datasets/1m3t2-78951/files/CebecauerTkadlec_GACR2026_MindMap.pdf> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .

@@ -42,8 +42,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 <https://creativecommons.org/licenses/by/4.0/>
     a dcterms:LicenseDocument ;
     dcterms:title
-        "Creative Commons Uveďte původ 4.0 Mezinárodní licence"@cs ,
-        "Creative Commons Attribution 4.0 International License"@en ;
+        "Creative Commons Uveďte původ 4.0 Mezinárodní"@cs ,
+        "Creative Commons Attribution 4.0 International"@en ;
 .
 
 <https://data.narodni-repozitar.cz/schemas/nr_datasets/nr-datasets-v1.0.0.json>
