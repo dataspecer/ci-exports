@@ -1,4 +1,4 @@
-<svg class="dataspecer-diagram" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1135" height="915" viewBox="179.5 -130.5 1135 915" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#000000">
+<svg class="dataspecer-diagram" style="color-scheme: light dark; background-color: light-dark(white, black);" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1135" height="915" viewBox="179.5 -130.5 1135 915" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#000000">
   <style>
     .dataspecer-diagram .shape { stroke-width: 1; }
     .dataspecer-diagram path.relationship { stroke-width: 2; stroke-linejoin: round; }
@@ -8,7 +8,7 @@
   </style>
 
   <!-- Background -->
-  <rect x="179.5" y="-130.5" width="1135" height="915" fill="#ffffff"/>
+  <rect x="179.5" y="-130.5" width="1135" height="915" fill="white" style="fill: light-dark(white, black)"/>
 
   <!-- Arrows -->
   <g class="relationship">
@@ -38,7 +38,7 @@
 
   <g class="generalization">
     <path class="relationship" d="M810 300 L810 380 L786.8 380" fill="none" stroke="#70d6ff"/>
-    <path class="relationship" d="M795.285 388.485 L786.8 380 L795.285 371.515 Z" fill="#ffffff" stroke="#70d6ff"/>
+    <path class="relationship" d="M795.285 388.485 L786.8 380 L795.285 371.515 Z" fill="white" stroke="#70d6ff" style="fill: light-dark(white, black)"/>
   </g>
 
   <g class="relationship">
@@ -53,17 +53,17 @@
 
   <g class="generalization">
     <path class="relationship" d="M1080.76 562 L1080.76 610" fill="none" stroke="#70d6ff"/>
-    <path class="relationship" d="M1089.245 601.515 L1080.76 610 L1072.275 601.515 Z" fill="#ffffff" stroke="#70d6ff"/>
+    <path class="relationship" d="M1089.245 601.515 L1080.76 610 L1072.275 601.515 Z" fill="white" stroke="#70d6ff" style="fill: light-dark(white, black)"/>
   </g>
 
   <g class="generalization">
     <path class="relationship" d="M950 430 L890 430 L890 610" fill="none" stroke="#70d6ff"/>
-    <path class="relationship" d="M898.485 601.515 L890 610 L881.515 601.515 Z" fill="#ffffff" stroke="#70d6ff"/>
+    <path class="relationship" d="M898.485 601.515 L890 610 L881.515 601.515 Z" fill="white" stroke="#70d6ff" style="fill: light-dark(white, black)"/>
   </g>
 
   <g class="generalization">
     <path class="relationship" d="M728.4 610 L728.4 528" fill="none" stroke="#70d6ff"/>
-    <path class="relationship" d="M719.915 536.485 L728.4 528 L736.885 536.485 Z" fill="#ffffff" stroke="#70d6ff"/>
+    <path class="relationship" d="M719.915 536.485 L728.4 528 L736.885 536.485 Z" fill="white" stroke="#70d6ff" style="fill: light-dark(white, black)"/>
   </g>
 
   <g class="relationship">
@@ -202,81 +202,81 @@
 
   <!-- Arrow labels -->
   <g class="relationship">
-    <rect class="shape" x="376.12" y="55" width="131.76" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="376.12" y="55" width="131.76" height="50" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="376.12" y="55" width="131.76" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="442" y="72.8">has specification</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="442" y="72.8">has specification</tspan></text>
 
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="442" y="96.8">(has resource)</tspan></text>
-    <rect class="shape" x="391.92" y="112" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="442" y="96.8">(has resource)</tspan></text>
+    <rect class="shape" x="391.92" y="112" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="391.92" y="112" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="412.96" y="126.8">[1..1]</tspan></text>
-    <rect class="shape" x="391.92" y="28" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="412.96" y="126.8">[1..1]</tspan></text>
+    <rect class="shape" x="391.92" y="28" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="391.92" y="28" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="412.96" y="42.8">[1..*]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="412.96" y="42.8">[1..*]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="1104.72" y="603" width="72.24" height="26" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="1104.72" y="603" width="72.24" height="26" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="1104.72" y="603" width="72.24" height="26" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1140.84" y="620.8">datatype</tspan></text>
-    <rect class="shape" x="1090.76" y="642" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1140.84" y="620.8">datatype</tspan></text>
+    <rect class="shape" x="1090.76" y="642" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="1090.76" y="642" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1111.8" y="656.8">[1..1]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1111.8" y="656.8">[1..1]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="287.68" y="257" width="74.64" height="26" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="287.68" y="257" width="74.64" height="26" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="287.68" y="257" width="74.64" height="26" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="325" y="274.8">profile of</tspan></text>
-    <rect class="shape" x="229.92" y="322" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="325" y="274.8">profile of</tspan></text>
+    <rect class="shape" x="229.92" y="322" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="229.92" y="322" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="250.96" y="336.8">[0..*]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="250.96" y="336.8">[0..*]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="544.68" y="257" width="90.64" height="26" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="544.68" y="257" width="90.64" height="26" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="544.68" y="257" width="90.64" height="26" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="590" y="274.8">specializes</tspan></text>
-    <rect class="shape" x="489.92" y="322" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="590" y="274.8">specializes</tspan></text>
+    <rect class="shape" x="489.92" y="322" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="489.92" y="322" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="510.96" y="336.8">[0..*]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="510.96" y="336.8">[0..*]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="396.92" y="273" width="90.16" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="396.92" y="273" width="90.16" height="50" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="396.92" y="273" width="90.16" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="442" y="290.8">is part of</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="442" y="290.8">is part of</tspan></text>
 
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="442" y="314.8">(Is Part Of)</tspan></text>
-    <rect class="shape" x="391.92" y="254" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="442" y="314.8">(Is Part Of)</tspan></text>
+    <rect class="shape" x="391.92" y="254" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="391.92" y="254" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="412.96" y="268.8">[1..1]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="412.96" y="268.8">[1..1]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="1016.8" y="327" width="50.96" height="26" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="1016.8" y="327" width="50.96" height="26" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="1016.8" y="327" width="50.96" height="26" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1042.28" y="344.8">range</tspan></text>
-    <rect class="shape" x="992.2" y="308" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1042.28" y="344.8">range</tspan></text>
+    <rect class="shape" x="992.2" y="308" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="992.2" y="308" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1013.24" y="322.8">[1..1]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1013.24" y="322.8">[1..1]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="808.28" y="412" width="63.44" height="26" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="808.28" y="412" width="63.44" height="26" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="808.28" y="412" width="63.44" height="26" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="840" y="429.8">domain</tspan></text>
-    <rect class="shape" x="789.92" y="308" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="840" y="429.8">domain</tspan></text>
+    <rect class="shape" x="789.92" y="308" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="789.92" y="308" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="810.96" y="322.8">[1..1]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="810.96" y="322.8">[1..1]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="394.24" y="556" width="166.64" height="26" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="394.24" y="556" width="166.64" height="26" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="394.24" y="556" width="166.64" height="26" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="477.56" y="573.8">reuses property value</tspan></text>
-    <rect class="shape" x="427.48" y="582" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="477.56" y="573.8">reuses property value</tspan></text>
+    <rect class="shape" x="427.48" y="582" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="427.48" y="582" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="448.52" y="596.8">[0..*]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="448.52" y="596.8">[0..*]</tspan></text>
   </g>
 </svg>

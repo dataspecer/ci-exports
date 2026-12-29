@@ -1,4 +1,4 @@
-<svg class="dataspecer-diagram" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1575" height="783" viewBox="139.5 89.5 1575 783" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#000000">
+<svg class="dataspecer-diagram" style="color-scheme: light dark; background-color: light-dark(white, black);" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1575" height="783" viewBox="139.5 89.5 1575 783" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#000000">
   <style>
     .dataspecer-diagram .shape { stroke-width: 1; }
     .dataspecer-diagram path.relationship { stroke-width: 2; stroke-linejoin: round; }
@@ -8,7 +8,7 @@
   </style>
 
   <!-- Background -->
-  <rect x="139.5" y="89.5" width="1575" height="783" fill="#ffffff"/>
+  <rect x="139.5" y="89.5" width="1575" height="783" fill="white" style="fill: light-dark(white, black)"/>
 
   <!-- Arrows -->
   <g class="relationship">
@@ -191,108 +191,108 @@
 
   <!-- Arrow labels -->
   <g class="relationship">
-    <rect class="shape" x="638.2" y="402" width="112.72" height="26" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="638.2" y="402" width="112.72" height="26" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="638.2" y="402" width="112.72" height="26" rx="15" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="694.56" y="419.8">kontaktní bod</tspan></text>
-    <rect class="shape" x="587.12" y="387" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="694.56" y="419.8">kontaktní bod</tspan></text>
+    <rect class="shape" x="587.12" y="387" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="587.12" y="387" width="42.08" height="20" rx="0" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="608.16" y="401.8">[0..*]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="608.16" y="401.8">[0..*]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="975.16" y="241" width="173.68" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="975.16" y="241" width="173.68" height="50" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="975.16" y="241" width="173.68" height="50" rx="15" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1062" y="258.8">periodicita aktualizace</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1062" y="258.8">periodicita aktualizace</tspan></text>
 
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1062" y="282.8">(frequency@en)</tspan></text>
-    <rect class="shape" x="1011.92" y="200" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1062" y="282.8">(frequency@en)</tspan></text>
+    <rect class="shape" x="1011.92" y="200" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="1011.92" y="200" width="42.08" height="20" rx="0" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1032.96" y="214.8">[0..1]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1032.96" y="214.8">[0..1]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="1265.68" y="476" width="206.96" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="1265.68" y="476" width="206.96" height="50" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="1265.68" y="476" width="206.96" height="50" rx="15" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1369.16" y="493.8">příslušný právní předpis</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1369.16" y="493.8">příslušný právní předpis</tspan></text>
 
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1369.16" y="517.8">(applicable legislation@en)</tspan></text>
-    <rect class="shape" x="1419.92" y="473" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1369.16" y="517.8">(applicable legislation@en)</tspan></text>
+    <rect class="shape" x="1419.92" y="473" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="1419.92" y="473" width="42.08" height="20" rx="0" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1440.96" y="487.8">[0..*]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1440.96" y="487.8">[0..*]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="807.04" y="241" width="119.92" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="807.04" y="241" width="119.92" height="50" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="807.04" y="241" width="119.92" height="50" rx="15" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="867" y="258.8">poskytovatel</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="867" y="258.8">poskytovatel</tspan></text>
 
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="867" y="282.8">(publisher@en)</tspan></text>
-    <rect class="shape" x="816.92" y="200" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="867" y="282.8">(publisher@en)</tspan></text>
+    <rect class="shape" x="816.92" y="200" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="816.92" y="200" width="42.08" height="20" rx="0" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="837.96" y="214.8">[0..1]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="837.96" y="214.8">[0..1]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="1278.72" y="356" width="180.88" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="1278.72" y="356" width="180.88" height="50" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="1278.72" y="356" width="180.88" height="50" rx="15" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1369.16" y="373.8">klasifikace dle EuroVoc</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1369.16" y="373.8">klasifikace dle EuroVoc</tspan></text>
 
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1369.16" y="397.8">(téma)</tspan></text>
-    <rect class="shape" x="1419.92" y="353" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1369.16" y="397.8">(téma)</tspan></text>
+    <rect class="shape" x="1419.92" y="353" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="1419.92" y="353" width="42.08" height="20" rx="0" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1440.96" y="367.8">[0..*]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1440.96" y="367.8">[0..*]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="602.52" y="518" width="188.56" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="602.52" y="518" width="188.56" height="50" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="602.52" y="518" width="188.56" height="50" rx="15" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="696.8" y="535.8">časové pokrytí</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="696.8" y="535.8">časové pokrytí</tspan></text>
 
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="696.8" y="559.8">(temporal coverage@en)</tspan></text>
-    <rect class="shape" x="591.6" y="515" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="696.8" y="559.8">(temporal coverage@en)</tspan></text>
+    <rect class="shape" x="591.6" y="515" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="591.6" y="515" width="42.08" height="20" rx="0" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="612.64" y="529.8">[0..*]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="612.64" y="529.8">[0..*]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="697.12" y="598" width="359.76" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="697.12" y="598" width="359.76" height="50" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="697.12" y="598" width="359.76" height="50" rx="15" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="877" y="615.8">související geografické území - prvek z RÚIAN</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="877" y="615.8">související geografické území - prvek z RÚIAN</tspan></text>
 
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="877" y="639.8">(geographical coverage@en)</tspan></text>
-    <rect class="shape" x="826.92" y="652" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="877" y="639.8">(geographical coverage@en)</tspan></text>
+    <rect class="shape" x="826.92" y="652" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="826.92" y="652" width="42.08" height="20" rx="0" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="847.96" y="666.8">[0..*]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="847.96" y="666.8">[0..*]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="982.16" y="643" width="242.16" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="982.16" y="643" width="242.16" height="50" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="982.16" y="643" width="242.16" height="50" rx="15" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1103.24" y="660.8">související geografické území</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1103.24" y="660.8">související geografické území</tspan></text>
 
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1103.24" y="684.8">(geographical coverage@en)</tspan></text>
-    <rect class="shape" x="1053.16" y="742" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1103.24" y="684.8">(geographical coverage@en)</tspan></text>
+    <rect class="shape" x="1053.16" y="742" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="1053.16" y="742" width="42.08" height="20" rx="0" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1074.2" y="756.8">[0..*]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1074.2" y="756.8">[0..*]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="1322.68" y="283" width="46.48" height="26" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="1322.68" y="283" width="46.48" height="26" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="1322.68" y="283" width="46.48" height="26" rx="15" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1345.92" y="300.8">téma</tspan></text>
-    <rect class="shape" x="1395.069" y="279.833" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1345.92" y="300.8">téma</tspan></text>
+    <rect class="shape" x="1395.069" y="279.833" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="1395.069" y="279.833" width="42.08" height="20" rx="0" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1416.109" y="294.633">[0..*]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="1416.109" y="294.633">[0..*]</tspan></text>
   </g>
 
   <g class="relationship">
-    <rect class="shape" x="572.6" y="340" width="114.8" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="572.6" y="340" width="114.8" height="50" rx="15" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="572.6" y="340" width="114.8" height="50" rx="15" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="630" y="357.8">je součástí</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="630" y="357.8">je součástí</tspan></text>
 
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="630" y="381.8">(in series@en)</tspan></text>
-    <rect class="shape" x="759.92" y="352" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="630" y="381.8">(in series@en)</tspan></text>
+    <rect class="shape" x="759.92" y="352" width="42.08" height="20" rx="0" fill="white" style="fill: light-dark(white, black)"/>
     <rect class="shape" x="759.92" y="352" width="42.08" height="20" rx="0" fill="#1effbc" fill-opacity="0.1"/>
-    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="780.96" y="366.8">[0..*]</tspan></text>
+    <text fill="black" style="fill: light-dark(black, white)" text-anchor="middle" xml:space="preserve"><tspan x="780.96" y="366.8">[0..*]</tspan></text>
   </g>
 </svg>
