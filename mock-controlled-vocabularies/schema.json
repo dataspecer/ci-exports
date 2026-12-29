@@ -9,7 +9,8 @@
       "type": "array",
       "items": {
         "type": "string",
-        "format": "iri"
+        "format": "iri",
+        "pattern": "^http://example\\.com/cv-a/[a-z]+$"
       }
     },
     "must_a_class_regex": {
@@ -18,13 +19,23 @@
       "items": {
         "type": "string",
         "format": "iri",
-        "pattern": "^http://example\\.com/cv-a/r.*$"
+        "allOf": [
+          {
+            "type": "string",
+            "pattern": "^http://example\\.com/cv-a/r.*$"
+          },
+          {
+            "type": "string",
+            "pattern": "^http://example\\.com/cv-a/[a-z]+$"
+          }
+        ]
       }
     },
     "must_a_single": {
       "title": "must_a_single",
       "type": "string",
-      "format": "iri"
+      "format": "iri",
+      "pattern": "^http://example\\.com/cv-a/[a-z]+$"
     },
     "must_a_object": {
       "title": "must_a_object",
@@ -38,7 +49,8 @@
         "properties": {
           "id": {
             "type": "string",
-            "format": "iri"
+            "format": "iri",
+            "pattern": "^http://example\\.com/cv-a/[a-z]+$"
           },
           "label": {
             "title": "label",
@@ -50,6 +62,10 @@
     "at_least_one_a": {
       "title": "at_least_one_a",
       "type": "array",
+      "contains": {
+        "type": "string",
+        "pattern": "^http://example\\.com/cv-a/[a-z]+$"
+      },
       "items": {
         "type": "string",
         "format": "iri"
@@ -57,12 +73,32 @@
     },
     "at_least_one_a_single": {
       "title": "at_least_one_a_single",
-      "type": "string",
-      "format": "iri"
+      "allOf": [
+        {
+          "type": "string",
+          "format": "iri"
+        },
+        {
+          "type": "string",
+          "pattern": "^http://example\\.com/cv-a/[a-z]+$"
+        }
+      ]
     },
     "at_least_one_a_object": {
       "title": "at_least_one_a_object",
       "type": "array",
+      "contains": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^http://example\\.com/cv-a/[a-z]+$"
+          }
+        }
+      },
       "items": {
         "title": "Value at_least_one_a_object",
         "type": "object",
@@ -87,7 +123,29 @@
       "items": {
         "type": "string",
         "format": "iri"
-      }
+      },
+      "allOf": [
+        {
+          "type": "array",
+          "contains": {
+            "type": "string",
+            "pattern": "^http://example\\.com/cv-a/[a-z]+$"
+          },
+          "items": {
+
+          }
+        },
+        {
+          "type": "array",
+          "contains": {
+            "type": "string",
+            "pattern": "^http://example\\.com/cv-b/[0-9]+$"
+          },
+          "items": {
+
+          }
+        }
+      ]
     },
     "recommended_a_default": {
       "title": "recommended_a_default",
@@ -100,6 +158,10 @@
     "recommended_a_require": {
       "title": "recommended_a_require",
       "type": "array",
+      "contains": {
+        "type": "string",
+        "pattern": "^http://example\\.com/cv-a/[a-z]+$"
+      },
       "items": {
         "type": "string",
         "format": "iri"
@@ -110,15 +172,21 @@
       "type": "array",
       "items": {
         "type": "string",
-        "format": "iri"
+        "format": "iri",
+        "pattern": "^http://example\\.com/cv-a/[a-z]+$"
       }
     },
     "recommended_a_both": {
       "title": "recommended_a_both",
       "type": "array",
+      "contains": {
+        "type": "string",
+        "pattern": "^http://example\\.com/cv-a/[a-z]+$"
+      },
       "items": {
         "type": "string",
-        "format": "iri"
+        "format": "iri",
+        "pattern": "^http://example\\.com/cv-a/[a-z]+$"
       }
     },
     "may_a": {
@@ -143,7 +211,29 @@
       "items": {
         "type": "string",
         "format": "iri"
-      }
+      },
+      "allOf": [
+        {
+          "type": "array",
+          "contains": {
+            "type": "string",
+            "pattern": "^http://example\\.com/cv-a/[a-z]+$"
+          },
+          "items": {
+
+          }
+        },
+        {
+          "type": "array",
+          "contains": {
+            "type": "string",
+            "pattern": "^http://example\\.com/cv-b/[0-9]+$"
+          },
+          "items": {
+
+          }
+        }
+      ]
     }
   }
 }

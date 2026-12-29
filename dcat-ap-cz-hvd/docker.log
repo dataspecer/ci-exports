@@ -99,7 +99,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#CatalogRecord",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#CatalogueRecord",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#CatalogueRecord",
@@ -144,7 +145,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#DataService",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#DataService",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#DataService",
@@ -240,7 +242,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#DatasetSeries",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#DatasetSeries",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#DatasetSeries",
@@ -277,7 +280,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#Distribution",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#Distribution",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#Distribution",
@@ -312,7 +316,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#Relationship",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#Relationship",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#Relationship",
@@ -355,7 +360,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#CatalogedResource",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#CataloguedResource",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#CataloguedResource",
@@ -398,7 +404,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#Role",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#Role",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#Role",
@@ -568,7 +575,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#Location",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#Location",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#Location",
@@ -685,7 +693,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#LicenseDocument",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#LicenceDocument",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#LicenceDocument",
@@ -722,7 +731,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#RightsStatement",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#RightsStatement",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#RightsStatement",
@@ -835,7 +845,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/ProvenanceStatement",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#ProvenanceStatement",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#ProvenanceStatement",
@@ -909,7 +920,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#PeriodOfTime",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#PeriodOfTime",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#PeriodOfTime",
@@ -944,7 +956,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#MediaTypeOrExtent",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#MediaTypeOrExtent",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#MediaTypeOrExtent",
@@ -979,7 +992,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#MediaType",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#MediaType",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#MediaType",
@@ -1057,7 +1071,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#Geometry",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#Geometry",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#Geometry",
@@ -1174,7 +1189,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#ChecksumAlgorithm",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#ChecksumAlgorithm",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#ChecksumAlgorithm",
@@ -1373,7 +1389,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#Instant",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#Instant",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#Instant",
@@ -1524,7 +1541,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/dcat#Dataset",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Dataset",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Dataset",
@@ -1567,7 +1585,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/dcat#Resource",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#CatalogedResource",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#CatalogedResource",
@@ -1610,7 +1629,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://xmlns.com/foaf/0.1/Document",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Document",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Document",
@@ -1645,7 +1665,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/2000/01/rdf-schema#Resource",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#rdfs-Resource",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#rdfs-Resource",
@@ -1741,7 +1762,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/RightsStatement",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#RightsStatement",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#RightsStatement",
@@ -1776,7 +1798,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/Standard",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Standard",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Standard",
@@ -1811,7 +1834,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/2006/vcard/ns#Kind",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Kind",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Kind",
@@ -1846,7 +1870,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://xmlns.com/foaf/0.1/Agent",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Agent",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Agent",
@@ -1881,7 +1906,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/LinguisticSystem",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#LinguisticSystem",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#LinguisticSystem",
@@ -1916,7 +1942,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/2000/01/rdf-schema#Class",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Class",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Class",
@@ -1953,7 +1980,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/dcat#Relationship",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Relationship",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Relationship",
@@ -1990,7 +2018,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/prov#Attribution",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Attribution",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Attribution",
@@ -2025,7 +2054,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/LicenseDocument",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#LicenseDocument",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#LicenseDocument",
@@ -2060,7 +2090,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/odrl/2/Policy",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Policy",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Policy",
@@ -2097,7 +2128,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/dcat#Distribution",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Distribution",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Distribution",
@@ -2140,7 +2172,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/dcat#DatasetSeries",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#DatasetSeries",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#DatasetSeries",
@@ -2181,7 +2214,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/Frequency",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Frequency",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Frequency",
@@ -2218,7 +2252,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/Location",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Location",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Location",
@@ -2298,7 +2333,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/prov#Entity",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Entity",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Entity",
@@ -2333,7 +2369,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/MediaType",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#MediaType",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#MediaType",
@@ -2368,7 +2405,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/MediaTypeOrExtent",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#MediaTypeOrExtent",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#MediaTypeOrExtent",
@@ -2487,7 +2525,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://xmlns.com/foaf/0.1/Person",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Person",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Person",
@@ -2526,7 +2565,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://xmlns.com/foaf/0.1/Organization",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Organization",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Organization",
@@ -2565,7 +2605,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/dcat#Role",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Role",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Role",
@@ -2602,7 +2643,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/2006/time#Instant",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Instant",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Instant",
@@ -2637,7 +2679,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/locn#Geometry",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Geometry",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Geometry",
@@ -2676,7 +2719,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://spdx.org/rdf/terms#Checksum",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Checksum",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Checksum",
@@ -2717,7 +2761,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://spdx.org/rdf/terms#ChecksumAlgorithm",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#ChecksumAlgorithm",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#ChecksumAlgorithm",
@@ -2839,7 +2884,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#CatalogRecord",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#CatalogueRecord",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#CatalogueRecord",
@@ -2884,7 +2930,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#DataService",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#DataService",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#DataService",
@@ -2980,7 +3027,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#DatasetSeries",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#DatasetSeries",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#DatasetSeries",
@@ -3017,7 +3065,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#Distribution",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#Distribution",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#Distribution",
@@ -3052,7 +3101,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#Relationship",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#Relationship",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#Relationship",
@@ -3095,7 +3145,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#CatalogedResource",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#CataloguedResource",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#CataloguedResource",
@@ -3138,7 +3189,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#Role",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#Role",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#Role",
@@ -3308,7 +3360,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#Location",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#Location",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#Location",
@@ -3425,7 +3478,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#LicenseDocument",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#LicenceDocument",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#LicenceDocument",
@@ -3462,7 +3516,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#RightsStatement",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#RightsStatement",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#RightsStatement",
@@ -3575,7 +3630,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/ProvenanceStatement",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#ProvenanceStatement",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#ProvenanceStatement",
@@ -3649,7 +3705,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#PeriodOfTime",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#PeriodOfTime",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#PeriodOfTime",
@@ -3684,7 +3741,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#MediaTypeOrExtent",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#MediaTypeOrExtent",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#MediaTypeOrExtent",
@@ -3719,7 +3777,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#MediaType",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#MediaType",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#MediaType",
@@ -3797,7 +3856,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#Geometry",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#Geometry",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#Geometry",
@@ -3914,7 +3974,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#ChecksumAlgorithm",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#ChecksumAlgorithm",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#ChecksumAlgorithm",
@@ -4113,7 +4174,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "https://mff-uk.github.io/specifications/dcat-dap#Instant",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-ap#Instant",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-ap#Instant",
@@ -4264,7 +4326,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/dcat#Dataset",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Dataset",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Dataset",
@@ -4307,7 +4370,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/dcat#Resource",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#CatalogedResource",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#CatalogedResource",
@@ -4350,7 +4414,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://xmlns.com/foaf/0.1/Document",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Document",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Document",
@@ -4385,7 +4450,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/2000/01/rdf-schema#Resource",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#rdfs-Resource",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#rdfs-Resource",
@@ -4481,7 +4547,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/RightsStatement",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#RightsStatement",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#RightsStatement",
@@ -4516,7 +4583,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/Standard",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Standard",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Standard",
@@ -4551,7 +4619,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/2006/vcard/ns#Kind",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Kind",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Kind",
@@ -4586,7 +4655,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://xmlns.com/foaf/0.1/Agent",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Agent",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Agent",
@@ -4621,7 +4691,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/LinguisticSystem",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#LinguisticSystem",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#LinguisticSystem",
@@ -4656,7 +4727,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/2000/01/rdf-schema#Class",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Class",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Class",
@@ -4693,7 +4765,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/dcat#Relationship",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Relationship",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Relationship",
@@ -4730,7 +4803,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/prov#Attribution",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Attribution",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Attribution",
@@ -4765,7 +4839,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/LicenseDocument",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#LicenseDocument",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#LicenseDocument",
@@ -4800,7 +4875,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/odrl/2/Policy",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Policy",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Policy",
@@ -4837,7 +4913,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/dcat#Distribution",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Distribution",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Distribution",
@@ -4880,7 +4957,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/dcat#DatasetSeries",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#DatasetSeries",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#DatasetSeries",
@@ -4921,7 +4999,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/Frequency",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Frequency",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Frequency",
@@ -4958,7 +5037,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/Location",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Location",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Location",
@@ -5038,7 +5118,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/prov#Entity",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Entity",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Entity",
@@ -5073,7 +5154,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/MediaType",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#MediaType",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#MediaType",
@@ -5108,7 +5190,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://purl.org/dc/terms/MediaTypeOrExtent",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#MediaTypeOrExtent",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#MediaTypeOrExtent",
@@ -5227,7 +5310,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://xmlns.com/foaf/0.1/Person",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Person",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Person",
@@ -5266,7 +5350,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://xmlns.com/foaf/0.1/Organization",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Organization",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Organization",
@@ -5305,7 +5390,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/dcat#Role",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Role",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Role",
@@ -5342,7 +5428,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/2006/time#Instant",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Instant",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Instant",
@@ -5377,7 +5464,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://www.w3.org/ns/locn#Geometry",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Geometry",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Geometry",
@@ -5416,7 +5504,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://spdx.org/rdf/terms#Checksum",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#Checksum",
     tags: [ "https://w3id.org/dsv/class-role#main" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#Checksum",
@@ -5457,7 +5546,8 @@ Unable to merge entities with colliding id https://mff-uk.github.io/specificatio
     description: {},
     descriptionFromProfiled: "http://spdx.org/rdf/terms#ChecksumAlgorithm",
     descriptionProperty: "http://www.w3.org/2004/02/skos/core#definition",
-  }, {
+  },
+  {
     iri: "https://mff-uk.github.io/specifications/dcat-dap#ChecksumAlgorithm",
     tags: [ "https://w3id.org/dsv/class-role#supportive" ],
     id: "https://mff-uk.github.io/specifications/dcat-dap#ChecksumAlgorithm",
