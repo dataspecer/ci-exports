@@ -15,8 +15,8 @@
 <http://purl.org/coar/resource_type/c_ddb1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <http://purl.org/coar/resource_type/c_ddb1> <http://www.w3.org/2004/02/skos/core#prefLabel> "dataset"@en .
 <http://purl.org/coar/resource_type/c_ddb1> <http://www.w3.org/2004/02/skos/core#prefLabel> "datová sada"@cs .
-<https://creativecommons.org/licenses/by/4.0/> <http://purl.org/dc/terms/title> "Creative Commons Attribution 4.0 International License"@en .
-<https://creativecommons.org/licenses/by/4.0/> <http://purl.org/dc/terms/title> "Creative Commons Uveďte původ 4.0 Mezinárodní licence"@cs .
+<https://creativecommons.org/licenses/by/4.0/> <http://purl.org/dc/terms/title> "Creative Commons Attribution 4.0 International"@en .
+<https://creativecommons.org/licenses/by/4.0/> <http://purl.org/dc/terms/title> "Creative Commons Uveďte původ 4.0 Mezinárodní"@cs .
 <https://creativecommons.org/licenses/by/4.0/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/dc/terms/LicenseDocument> .
 <https://data.narodni-repozitar.cz/general/datasets/dmq82-ed856/files/REPO.tar> <http://purl.org/dc/terms/format> <http://publications.europa.eu/resource/authority/file-type/TAR> .
 <https://data.narodni-repozitar.cz/general/datasets/dmq82-ed856/files/REPO.tar> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
