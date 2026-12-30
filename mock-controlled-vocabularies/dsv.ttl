@@ -16,7 +16,7 @@
 
 
 <http://example.com/profile#> a prof:Profile, dsv:ApplicationProfile;
-    dsv:controlledVocabularies <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2>.
+    dsv-cv:controlledVocabularies <http://example.com/profile/controlled-vocabulary-catalog/cv-json-schema-test-v2>.
 :Test dct:isPartOf <http://example.com/profile#>;
     a dsv:TermProfile;
     skos:prefLabel "Test"@en;
